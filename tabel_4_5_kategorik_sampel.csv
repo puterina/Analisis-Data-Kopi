@@ -1,0 +1,15 @@
+Variabel,Kategori,Frekuensi,Persentase
+Processing.Method,Washed / Wet,188,61.04
+Processing.Method,Natural / Dry,59,19.16
+Processing.Method,Tidak diketahui,39,12.66
+Processing.Method,Semi-washed / Semi-pulped,13,4.22
+Processing.Method,Other,6,1.95
+Processing.Method,Pulped natural / honey,3,0.97
+Color,Green,214,69.48
+Color,Tidak diketahui,59,19.16
+Color,Bluish-Green,22,7.14
+Color,Blue-Green,13,4.22
+Country.of.Origin (Top 3 + Lainnya),Colombia,43,13.96
+Country.of.Origin (Top 3 + Lainnya),Guatemala,50,16.23
+Country.of.Origin (Top 3 + Lainnya),Mexico,49,15.91
+Country.of.Origin (Top 3 + Lainnya),Lainnya,166,53.9
